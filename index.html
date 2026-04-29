@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEB APP LIBRI - FIREBASE: FIRESTRORE</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <h1>WEB APP LIBRI - FIREBASE: FIRESTRORE</h1>
+
+    <div class="content">
+
+        <form id="add-book-form">
+
+            <input type="text" name="titulo" id="titulo" placeholder="Digite o nome do livro ">
+            <input type="text" name="autor" id="autor" placeholder="Digite o nome do autor ">
+
+            <button>CADASTRAR</button>
+
+        </form>
+        <ul id="book-list"></ul>
+    </div>
+    
+</body>
+
+<script src="https://www.gstatic.com/firebasejs/5.0.3/firebase-app.js"></script>
+
+<script src="https://www.gstatic.com/firebasejs/5.0.3/firebase-firestore.js"></script>
+
+<script>
+const firebaseConfig = {
+    apiKey: "AIzaSyD3XKhWqiC_Ua5h1Gubxvb5f7MkydlP8_o",
+    authDomain: "app-bd3-aula-kawan.firebaseapp.com",
+    projectId: "app-bd3-aula-kawan",
+    storageBucket: "app-bd3-aula-kawan.firebasestorage.app",
+    messagingSenderId: "293811450901",
+    appId: "1:293811450901:web:0befcb6ea7e5b3a524ca1c"
+};
+
+firebase.initializeApp(firebaseConfig);
+
+const db = firebase.firestore();
+db.settings({
+    timestampsInSnapshots: true
+});
+
+console.log ("teste de conexão");
+console.log(db);
+
+
+</script>
+
+<script src="app.js">
+     
+</script>
+
+</html>

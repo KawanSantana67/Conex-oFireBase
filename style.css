@@ -1,0 +1,118 @@
+body{
+    margin: 0;
+    background: linear-gradient(135deg, #00abfa, #0066ff);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1{
+    color: #fff;
+    font-size: 48px;
+    letter-spacing: 1px;
+    margin-top: 60px;
+    text-align: center;
+}
+
+.content{
+    background: rgba(255,255,255,0.95);
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    backdrop-filter: blur(10px);
+}
+
+ul{
+    list-style-type: none;
+    padding: 0;
+}
+
+li{
+    padding: 15px 20px;
+    margin-bottom: 10px;
+    background: #f9f9f9;
+    font-size: 18px;
+    color: #444;
+    position: relative;
+    border-radius: 10px;
+    transition: all 0.2s ease;
+}
+
+li:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+li span{
+    display: block;
+}
+
+li span:nth-child(1){
+    font-weight: bold;
+}
+
+li span:nth-child(2){
+    font-size: 14px;
+    margin-top: 4px;
+    color: #777;
+}
+
+li div{
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+    background: #ff4d4d;
+    color: #fff;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+li div:hover{
+    background: #ff1a1a;
+}
+
+form{
+    margin-bottom: 20px;
+}
+
+form input{
+    width: 40%;
+    border: none;
+    border-radius: 8px;
+    margin: 5px;
+    padding: 12px;
+    font-size: 16px;
+    background: #f1f1f1;
+    transition: 0.2s;
+}
+
+form input:focus{
+    outline: none;
+    background: #fff;
+    box-shadow: 0 0 0 2px #0066ff;
+}
+
+button{
+    border: none;
+    border-radius: 8px;
+    padding: 12px;
+    width: 15%;
+    background: #0066ff;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover{
+    background: #004ecc;
+    transform: scale(1.05);
+}
